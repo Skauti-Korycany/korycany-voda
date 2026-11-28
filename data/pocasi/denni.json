@@ -1,5 +1,5 @@
 {
- "vytvoreno": "2026-11-28T14:16Z",
+ "vytvoreno": "2026-11-28T22:49Z",
  "stanice": {
   "chmu_korycany": {
    "wsi": "0-203-0-41701068002",
@@ -6364,7 +6364,7 @@
   }
  },
  "log": [
-  "12_pocasi.py 2026-11-28 14:16 UTC",
+  "12_pocasi.py 2026-11-28 22:49 UTC",
   "1) CHMU Korycany (srazky)",
   "  0-203-0-41701068002 2026-11: 162 zaznamu",
   "  0-203-0-41701068002 2026-10: 186 zaznamu",
@@ -6394,11 +6394,11 @@
   "  0-20000-0-11774 2026-09: 1200 zaznamu",
   "  svit Holešov: 88 dni (2026-09-01..2026-11-27)",
   "3) Povodi Moravy KS Korycany",
-  "  24 hodinovych radku (27.11. 16:00 - 28.11. 15:00)",
-  "  archiv pmo_korycany.csv: 940 radku",
+  "  24 hodinovych radku (28.11. 00:00 - 28.11. 23:00)",
+  "  archiv pmo_korycany.csv: 948 radku",
   "4) hladiny.cz Nemotice_SR",
-  "  10 hodinovych radku (28.11. 03:00 - 28.11. 12:00)",
-  "  archiv nemotice.csv: 748 radku",
+  "  10 hodinovych radku (28.11. 11:00 - 28.11. 20:00)",
+  "  archiv nemotice.csv: 756 radku",
   "5) denni.json"
  ]
 }
