@@ -1,38 +1,38 @@
-12_pocasi.py 2026-12-05 23:16 UTC
+12_pocasi.py 2026-12-06 04:03 UTC
 1) CHMU Korycany (srazky)
-  0-203-0-41701068002 2026-12: 24 zaznamu
+  0-203-0-41701068002 2026-12: 30 zaznamu
   0-203-0-41701068002 2026-11: 30 zaznamu
   0-203-0-41701068002 2026-10: 186 zaznamu
 2) CHMU Nemochovice
-  0-203-0-41503035001 2026-12: 128 zaznamu
+  0-203-0-41503035001 2026-12: 160 zaznamu
   0-203-0-41503035001 2026-11: 960 zaznamu
   0-203-0-41503035001 2026-10: 1240 zaznamu
   Nemochovice P: 65 dni (2026-10-01..2026-12-04)
-  Nemochovice T: 64 dni (2026-10-01..2026-12-03)
-  Nemochovice Tmax: 64 dni (2026-10-01..2026-12-03)
-  Nemochovice Tmin: 64 dni (2026-10-01..2026-12-03)
-  Nemochovice H: 64 dni (2026-10-01..2026-12-03)
-  Nemochovice F: 64 dni (2026-10-01..2026-12-03)
+  Nemochovice T: 65 dni (2026-10-01..2026-12-04)
+  Nemochovice Tmax: 65 dni (2026-10-01..2026-12-04)
+  Nemochovice Tmin: 65 dni (2026-10-01..2026-12-04)
+  Nemochovice H: 65 dni (2026-10-01..2026-12-04)
+  Nemochovice F: 65 dni (2026-10-01..2026-12-04)
   Korycany P: 31 dni s hodnotou
 2b) slunecni svit (pro vypar)
-  0-203-0-11754 2026-12: 212 zaznamu
+  0-203-0-11754 2026-12: 265 zaznamu
   0-203-0-11754 2026-11: 1830 zaznamu
   0-203-0-11754 2026-10: 1891 zaznamu
-  svit Staré Město: 65 dni (2026-10-01..2026-12-04)
-  0-203-0-11751 2026-12: 212 zaznamu
+  svit Staré Město: 66 dni (2026-10-01..2026-12-05)
+  0-203-0-11751 2026-12: 265 zaznamu
   0-203-0-11751 2026-11: 1830 zaznamu
   0-203-0-11751 2026-10: 1891 zaznamu
-  svit Kroměříž: 65 dni (2026-10-01..2026-12-04)
-  0-20000-0-11774 2026-12: 160 zaznamu
+  svit Kroměříž: 66 dni (2026-10-01..2026-12-05)
+  0-20000-0-11774 2026-12: 200 zaznamu
   0-20000-0-11774 2026-11: 1530 zaznamu
   0-20000-0-11774 2026-10: 1612 zaznamu
-  svit Holešov: 65 dni (2026-10-01..2026-12-04)
+  svit Holešov: 66 dni (2026-10-01..2026-12-05)
 3) Povodi Moravy KS Korycany
-  24 hodinovych radku (05.12. 01:00 - 06.12. 00:00)
-  archiv pmo_korycany.csv: 1110 radku
+  24 hodinovych radku (05.12. 05:00 - 06.12. 04:00)
+  archiv pmo_korycany.csv: 1114 radku
 4) hladiny.cz Nemotice_SR
   10 hodinovych radku (05.12. 11:00 - 05.12. 20:00)
   archiv nemotice.csv: 864 radku
 5) denni.json
-  zpusob vypoctu vyparu (dni): {'pm': 368, None: 1}
-  dni celkem 369, s ET0 368, s P 369
+  zpusob vypoctu vyparu (dni): {'pm': 369}
+  dni celkem 369, s ET0 369, s P 369
