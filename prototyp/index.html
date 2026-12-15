@@ -1214,7 +1214,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
     <button role="tab" aria-selected="false" data-tab="model">O modelu</button>
   </nav>
 </header>
-<details class="banner"><summary><b>Zjednodušený model založený na reálných datech z Koryčan a blízkého okolí. Určeno pro osvětu. Nevalidováno.</b> <span class="more">víc</span></summary>Po kliku do mapy se sklon a půda načtou z dat (DMR 5G ČÚZK, hydrologické skupiny půd VÚMOP, v.v.i., CC BY-NC); střechy a výměry načítáme z katastru (ČÚZK) po kliknutí na parcely. Zpevněné plochy zadáváš sám. Značky: ✅ ověřený zdroj, ⏳ starší než rok, 📄 citace, 🤔 AI odhad.</details>
+<details class="banner"><summary><b>Zjednodušený model založený na reálných datech z Koryčan a blízkého okolí. Určeno pro osvětu.</b> <span class="more">víc</span></summary>Po kliku do mapy se sklon a půda načtou z dat (DMR 5G ČÚZK, hydrologické skupiny půd VÚMOP, v.v.i., CC BY-NC); střechy a výměry načítáme z katastru (ČÚZK) po kliknutí na parcely. Zpevněné plochy zadáváš sám. Značky: ✅ ověřený zdroj, ⏳ starší než rok, 📄 citace, 🤔 AI odhad.</details>
 
 <main>
 <!-- ======================= JAK BYLO ======================= -->
@@ -1310,7 +1310,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
     <div class="legend"><span><b style="background:var(--water)"></b>pramen Koryčany, průměrná vydatnost za rok (litry za sekundu)</span><span><b class="ln" style="border-color:var(--warn)"></b>klouzavý průměr 10 let</span></div>
     <svg class="jb-chart" id="jb-h2" viewBox="0 0 720 200" role="img" aria-label="Průtok Kyjovky nad nádrží po letech"></svg>
     <div class="legend"><span><b style="background:var(--chip)"></b>Kyjovka nad nádrží, průměrný průtok za rok (litry za sekundu)</span><span><b class="ln" style="border-color:var(--warn)"></b>klouzavý průměr 10 let</span></div>
-    <p class="jb-zdroj">Měření ČHMÚ, roční průměry.</p>
+    <p class="jb-zdroj">Měření ČHMÚ, roční průměry. Odkud jsou data: <a href="https://opendata.chmi.cz/hydrology/groundwater/" target="_blank" rel="noopener">vydatnost pramenů</a> (pramen Koryčany = PB0425), <a href="https://opendata.chmi.cz/hydrology/historical/data/daily/" target="_blank" rel="noopener">průtok Kyjovky</a> (stanice 483100), <a href="https://github.com/Skauti-Korycany/korycany-voda/tree/main/data/hydro" target="_blank" rel="noopener">vybrané řady pro Koryčany</a>. Na webu ČHMÚ: <a href="https://www.chmi.cz/voda/podzemni-vody" target="_blank" rel="noopener">aktuální stav pramenů a vrtů</a>.</p>
     <details class="jb-cist"><summary><b>Pro zvídavé</b> - jak se to měří a jak jistý je pokles</summary><p id="jb-h-n"></p></details>
 
     <figure class="foto-pas"><img src="../web/foto/suche-stromy-1200.webp" srcset="../web/foto/suche-stromy-1200.webp 1200w, ../web/foto/suche-stromy-2400.webp 2400w" sizes="(min-width:1232px) 1168px, 100vw" width="1200" height="300" alt="Usychající stromy proti modré obloze" loading="lazy" decoding="async"></figure>
@@ -1720,7 +1720,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   <section class="uz-ch" id="om-1">
     <div class="jb-kicker">Kapitola 1 · Stav</div>
     <h3 class="jb-ch">Co je hotové a co chybí</h3>
-    <p class="jb-p">Aplikace běží na skutečných datech o terénu, půdě, budovách a srážkách v Koryčanech, ale zatím jsme ji neporovnali s měřením průtoku v potoce. Proto u ní stojí <b>nevalidováno</b>.</p>
+    <p class="jb-p">Aplikace běží na skutečných datech o terénu, půdě, budovách a srážkách v Koryčanech, ale zatím jsme ji neporovnali s měřením průtoku v potoce. Model je tedy zatím <b>nevalidovaný</b>.</p>
     <div class="om-stav">
       <div class="om-s ok"><span class="jb-kicker">Hotovo</span><ul>
         <li><b>Historie:</b> srážky ČHMÚ Koryčany od roku 1921, teploty od roku 2001, měřené prameny a průtok Kyjovky, možný výpar z měření (Penman-Monteith); denní data se stahují sama čtyřikrát denně.</li>

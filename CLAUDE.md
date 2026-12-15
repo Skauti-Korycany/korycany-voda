@@ -9,7 +9,7 @@ Osvětová webová aplikace pro obyvatele Koryčan (okres Kroměříž): reáln�
 - Repozitář: https://github.com/Skauti-Korycany/korycany-voda (větev `main` = pravda)
 - Web (GitHub Pages): https://skauti-korycany.github.io/korycany-voda/ (+ `stav.html`, `web/test.html`)
 - Cíl není projektový model. Cíl je, aby lidé pochopili souvislosti a věděli, co může udělat kdo (domácnost, obec, zemědělec, lesník, škola).
-- Aplikace musí vždy viditelně říkat: zjednodušený model pro osvětu; **nevalidováno** (dokud není porovnání s měřením). "Ne projekt" uživatel z upozornění nahoře záměrně vypustil (16. 11.), zůstává v O modelu.
+- Aplikace musí vždy viditelně říkat: zjednodušený model pro osvětu. Slovo "nevalidováno" uživatel z upozornění nahoře vypustil (15. 12. 2026), informace zůstává v O modelu (kap. 1), dokud není porovnání s měřením. "Ne projekt" uživatel z upozornění nahoře záměrně vypustil (16. 11.), zůstává v O modelu.
 
 ## 2. Uživatel a pravidla spolupráce
 
@@ -130,7 +130,7 @@ Kontrolní hodnoty (musí sedět s Pythonem): území CN 67,4, P40 74 205 m³ (0
 ## 9. Otevřené úkoly
 
 Aktuální pořadí je v `docs/STAV.md` (Další kroky). Trvale otevřené:
-- Validace s daty Povodí Moravy; do té doby "nevalidováno".
+- Validace s daty Povodí Moravy; do té doby "nevalidovaný" v O modelu.
 - Transformace vlny poldrem (jádro zatím jen objemová bilance).
 - Fáze 5: škola/expert + formulář měření (bez osobních údajů žáků; úložiště mimo GitHub Pages chybí).
 - Neznámé: kanalizace jednotná/oddílná (S02, S06), kam odvádějí vodu velké střechy, meliorace (SPÚ), zpevněné plochy u domů.

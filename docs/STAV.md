@@ -1,10 +1,10 @@
 # STAV projektu Koryčany resilience
 
-Aktualizováno: 16. 11. 2026. Jen to, co je potřeba pro pokračování. Pravidla a architektura: `CLAUDE.md`. Data a skripty: `docs/PIPELINE.md`. Podrobnosti, čísla z rozborů a starší rozhodnutí: `docs/STAV-HISTORIE.md` (číst cíleně; na konci je plné znění tohoto souboru před zkrácením).
+Aktualizováno: 15. 12. 2026. Jen to, co je potřeba pro pokračování. Pravidla a architektura: `CLAUDE.md`. Data a skripty: `docs/PIPELINE.md`. Podrobnosti, čísla z rozborů a starší rozhodnutí: `docs/STAV-HISTORIE.md` (číst cíleně; na konci je plné znění tohoto souboru před zkrácením).
 
 ## Kde jsme
 
-Web běží na GitHub Pages, 5 záložek, zkouší se neformálně s lidmi. Stále nese "nevalidováno". Dnes (15. 11.) po zpětné vazbě čtenáře:
+Web běží na GitHub Pages, 5 záložek, zkouší se neformálně s lidmi. Slovo "nevalidováno" je od 15. 12. jen v O modelu (kap. 1), z upozornění nahoře ho uživatel vypustil. Dnes (15. 11.) po zpětné vazbě čtenáře:
 
 - **Jak bylo** přepsáno podle dlouhých řad a měření: nadpis "Prší stejně jako před sto lety. Vody v krajině přesto ubývá.", 7 kapitol (srážky, letní žízeň a výpar, prameny a Kyjovka, horko, lijáky, letošek, výzva). Kap. 2, 3 a 5 už mají úroveň laik + rozbalovací "Pro zvídavé".
 - **Výpar** se v celé aplikaci počítá metodou Penman-Monteith FAO-56 (dřív Hargreaves z teplot, nadhodnocoval o ~23 %). Denní sběr stahuje i sluneční svit.
@@ -37,6 +37,12 @@ Před zveřejněním (pořadí určí uživatel):
 - Místní fotky; lokální čísla ClimRisk; podklady NOO 2026, SPPK, vodní zákon, ČSN 75 9010.
 - Rozhodnutí o `stav.html` (čísla natvrdo k 27. 10.): aktualizovat, generovat, nebo nahradit odkazem na O modelu.
 - Zítra zkontrolovat, že se datum počasí na webu posunulo (první noční běh sběru s novou metodou).
+
+## Kontrola letošních srážek (15. 12. 2026)
+
+- Web: 376,5 mm od 1. 1. do 13. 12. = 62 % normálu za stejné dny (610 mm). Leden až říjen (328,9 mm) sedí den po dni se soubory ČHMÚ Koryčany ✅. Od 1. 11. (47,6 mm) je to náhrada: srážkoměr Povodí Moravy a Nemochovice, ČHMÚ Koryčany ještě nedodal.
+- Server Povodí Moravy (sap.pmo.cz) od 10. 12. odmítá spojení, doplňuje se z Nemochovic.
+- Slabina: den, kdy srážkoměru PMO chybí i jen hodina, se bere celý z Nemochovic, i když PMO naměřil víc (26. 11.: 9,1 proti 5,0 mm; 9. 12.: 5,2 proti 3,7 mm). Letos dohromady asi -6 mm, opraví se samo po dodání dat ČHMÚ. Návrh na úpravu `12_pocasi.py` čeká na rozhodnutí uživatele.
 
 ## Platná rozhodnutí
 

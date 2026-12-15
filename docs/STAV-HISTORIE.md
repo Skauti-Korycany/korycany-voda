@@ -2,6 +2,11 @@
 
 Původní znění docs/STAV.md po relacích, beze změn. Aktuální stav je v `docs/STAV.md`. Starší rozhodnutí mohou být nahrazena novějšími (u nahrazených je to v textu poznamenáno).
 
+## 15. 12. 2026 - úvod bez "nevalidováno", odkazy u pramenů, kontrola srážek
+- Z upozornění nahoře vypuštěno "Nevalidováno" (přání uživatele); v O modelu kap. 1 věta upravena na "Model je tedy zatím nevalidovaný". V popisu stránky pro vyhledávače a náhledy odkazů (meta description) slovo zůstalo.
+- Historie kap. 3: pod grafy odkazy na data ČHMÚ (groundwater, historical/data/daily ✅ otevřeno), na naše CSV v `data/hydro` a na stránku ČHMÚ Podzemní vody ✅.
+- Srážky 2026: soubory ČHMÚ `recent/data/daily/MM/dly-0-203-0-41701068002-2026MM.json` za leden až říjen porovnány s `denni.json`, shoda všech dnů. Měsíce I-X: 14,8 / 29,0 / 34,3 / 5,5 / 48,5 / 32,8 / 44,7 / 34,7 / 54,2 / 30,4 = 328,9 mm; XI 30,6 a XII (do 13.) 17,0 z náhradních stanic. Kontrola proti územním průměrům ČHMÚ za I-XI ✅: Koryčany 359,5 mm, Zlínský kraj 504 mm (70 % normálu), Jihomoravský kraj 349 mm (66 %).
+
 ## 16. 11. 2026 - fotopruhy
 - Uživatel dodal 12 vlastních fotek 2400-2576 × 600-644 px (+1 menší 1225 px). Převod na WebP 1200 px (q74) a 2400 px (q60), ořez na 4:1.
 - Rozmístění: Historie nahoře oblačnost; kap. 2 hladina Kyjovky, 3 Kyjovka, 4 suché stromy, 5 tekoucí voda, 6 odtékající voda (jen 1200 px); Můj pozemek malá tůň (mobil 80 px výška, ať mapa zůstane v obraze); Celé území velká tůň; Katalog bobří hráz; O modelu odtékající voda 2. Rezerva: koryto potoka, most přes vodu.
