@@ -1,5 +1,5 @@
 {
- "vytvoreno": "2026-12-21T02:13Z",
+ "vytvoreno": "2026-12-21T13:05Z",
  "stanice": {
   "chmu_korycany": {
    "wsi": "0-203-0-41701068002",
@@ -6783,7 +6783,7 @@
   }
  },
  "log": [
-  "12_pocasi.py 2026-12-21 02:13 UTC",
+  "12_pocasi.py 2026-12-21 13:05 UTC",
   "1) CHMU Korycany (srazky)",
   "  0-203-0-41701068002 2026-12: 114 zaznamu",
   "  0-203-0-41701068002 2026-11: 30 zaznamu",
@@ -6820,8 +6820,8 @@
   "  0 hodinovych radku",
   "  archiv pmo_korycany.csv: 1208 radku",
   "4) hladiny.cz Nemotice_SR",
-  "  10 hodinovych radku (20.12. 11:00 - 20.12. 20:00)",
-  "  archiv nemotice.csv: 1112 radku",
+  "  10 hodinovych radku (21.12. 05:00 - 21.12. 12:00)",
+  "  archiv nemotice.csv: 1122 radku",
   "5) denni.json"
  ]
 }
