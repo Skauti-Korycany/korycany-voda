@@ -1,32 +1,32 @@
-12_pocasi.py 2026-12-21 23:37 UTC
+12_pocasi.py 2026-12-22 12:45 UTC
 1) CHMU Korycany (srazky)
-  0-203-0-41701068002 2026-12: 114 zaznamu
+  0-203-0-41701068002 2026-12: 120 zaznamu
   0-203-0-41701068002 2026-11: 30 zaznamu
   0-203-0-41701068002 2026-10: 186 zaznamu
 2) CHMU Nemochovice
-  0-203-0-41503035001 2026-12: 608 zaznamu
+  0-203-0-41503035001 2026-12: 640 zaznamu
   0-203-0-41503035001 2026-11: 960 zaznamu
   0-203-0-41503035001 2026-10: 1240 zaznamu
-  Nemochovice P: 80 dni (2026-10-01..2026-12-19)
-  Nemochovice T: 80 dni (2026-10-01..2026-12-19)
-  Nemochovice Tmax: 80 dni (2026-10-01..2026-12-19)
-  Nemochovice Tmin: 80 dni (2026-10-01..2026-12-19)
-  Nemochovice H: 80 dni (2026-10-01..2026-12-19)
-  Nemochovice F: 80 dni (2026-10-01..2026-12-19)
+  Nemochovice P: 81 dni (2026-10-01..2026-12-20)
+  Nemochovice T: 81 dni (2026-10-01..2026-12-20)
+  Nemochovice Tmax: 81 dni (2026-10-01..2026-12-20)
+  Nemochovice Tmin: 81 dni (2026-10-01..2026-12-20)
+  Nemochovice H: 81 dni (2026-10-01..2026-12-20)
+  Nemochovice F: 81 dni (2026-10-01..2026-12-20)
   Korycany P: 31 dni s hodnotou
 2b) slunecni svit (pro vypar)
-  0-203-0-11754 2026-12: 1007 zaznamu
+  0-203-0-11754 2026-12: 1060 zaznamu
   0-203-0-11754 2026-11: 1830 zaznamu
   0-203-0-11754 2026-10: 1891 zaznamu
-  svit Staré Město: 80 dni (2026-10-01..2026-12-19)
-  0-203-0-11751 2026-12: 1007 zaznamu
+  svit Staré Město: 81 dni (2026-10-01..2026-12-20)
+  0-203-0-11751 2026-12: 1060 zaznamu
   0-203-0-11751 2026-11: 1830 zaznamu
   0-203-0-11751 2026-10: 1891 zaznamu
-  svit Kroměříž: 80 dni (2026-10-01..2026-12-19)
-  0-20000-0-11774 2026-12: 760 zaznamu
+  svit Kroměříž: 81 dni (2026-10-01..2026-12-20)
+  0-20000-0-11774 2026-12: 800 zaznamu
   0-20000-0-11774 2026-11: 1530 zaznamu
   0-20000-0-11774 2026-10: 1612 zaznamu
-  svit Holešov: 80 dni (2026-10-01..2026-12-19)
+  svit Holešov: 81 dni (2026-10-01..2026-12-20)
 3) Povodi Moravy KS Korycany
   chyba <urlopen error [Errno 111] Connection refused> https://sap.pmo.cz/portal/Srazky/cz/pc/Mereni.aspx?id=60&oid=3
   chyba <urlopen error [Errno 111] Connection refused> https://sap.pmo.cz/portal/Srazky/cz/pc/Mereni.aspx?id=60&oid=3
@@ -35,8 +35,8 @@
   0 hodinovych radku
   archiv pmo_korycany.csv: 1208 radku
 4) hladiny.cz Nemotice_SR
-  10 hodinovych radku (21.12. 11:00 - 21.12. 20:00)
-  archiv nemotice.csv: 1130 radku
+  10 hodinovych radku (22.12. 03:00 - 22.12. 12:00)
+  archiv nemotice.csv: 1140 radku
 5) denni.json
-  zpusob vypoctu vyparu (dni): {'pm': 384}
-  dni celkem 384, s ET0 384, s P 384
+  zpusob vypoctu vyparu (dni): {'pm': 385}
+  dni celkem 385, s ET0 385, s P 385
