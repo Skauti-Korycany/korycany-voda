@@ -1,4 +1,4 @@
-12_pocasi.py 2026-12-22 12:45 UTC
+12_pocasi.py 2026-12-22 22:03 UTC
 1) CHMU Korycany (srazky)
   0-203-0-41701068002 2026-12: 120 zaznamu
   0-203-0-41701068002 2026-11: 30 zaznamu
@@ -35,8 +35,8 @@
   0 hodinovych radku
   archiv pmo_korycany.csv: 1208 radku
 4) hladiny.cz Nemotice_SR
-  10 hodinovych radku (22.12. 03:00 - 22.12. 12:00)
-  archiv nemotice.csv: 1140 radku
+  10 hodinovych radku (22.12. 11:00 - 22.12. 20:00)
+  archiv nemotice.csv: 1148 radku
 5) denni.json
   zpusob vypoctu vyparu (dni): {'pm': 385}
   dni celkem 385, s ET0 385, s P 385
